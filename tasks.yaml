@@ -8,7 +8,7 @@ includes:
   - pull: https://raw.githubusercontent.com/defenseunicorns/uds-common/v1.34.1/tasks/pull.yaml
   - deploy: https://raw.githubusercontent.com/defenseunicorns/uds-common/v1.34.1/tasks/deploy.yaml
   - setup: https://raw.githubusercontent.com/defenseunicorns/uds-common/v1.34.1/tasks/setup.yaml
-  - actions: https://raw.githubusercontent.com/defenseunicorns/uds-common/v1.34.1/tasks/actions.yaml
+  - actions: https://raw.githubusercontent.com/defenseunicorns/uds-common/70c5b784e12963478c951bfff3cd73580c63002e/tasks/actions.yaml
   - upgrade: https://raw.githubusercontent.com/defenseunicorns/uds-common/v1.34.1/tasks/upgrade.yaml
   - publish: https://raw.githubusercontent.com/defenseunicorns/uds-common/v1.34.1/tasks/publish.yaml
 
