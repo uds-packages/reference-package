@@ -30,7 +30,7 @@ jobs:
         architecture: [amd64, arm64]
     steps:
       - name: Build, test, sign, and publish
-        uses: defenseunicorns/uds-common/.github/actions/publish@807de6f4efca9f51ee5e8d3e466d5f089c9eaab8 # v1.34.1
+        uses: defenseunicorns/uds-common/.github/actions/publish@70c5b784e12963478c951bfff3cd73580c63002e # UDS CLI v0.42.0 and UDS-PK v0.3.0
         with:
           flavor: ${{ matrix.flavor }}
           options: --set BASE_REPO="ghcr.io/uds-packages"
