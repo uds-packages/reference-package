@@ -34,8 +34,6 @@ jobs:
         with:
           flavor: ${{ matrix.flavor }}
           options: --set BASE_REPO="ghcr.io/uds-packages"
-          registry1-username: ${{ secrets.IRON_BANK_ROBOT_USERNAME }}
-          registry1-password: ${{ secrets.IRON_BANK_ROBOT_PASSWORD }}
           rapidfort-username: ${{ secrets.RAPIDFORT_USERNAME }}
           rapidfort-password: ${{ secrets.RAPIDFORT_PASSWORD }}
           chainguard-identity: ${{ secrets.CHAINGUARD_IDENTITY }}
